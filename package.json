@@ -1,0 +1,22 @@
+{
+  "name": "rice-bran",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "db:local": "wrangler d1 execute rice-bran --local --file schema.sql",
+    "db:remote": "wrangler d1 execute rice-bran --remote --file schema.sql",
+    "dev": "next build && wrangler dev",
+    "deploy": "next build && wrangler deploy",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

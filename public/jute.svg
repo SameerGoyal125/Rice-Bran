@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240">
+  <defs>
+    <filter id="across" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".012 .28" numOctaves="2" seed="4" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .19  0 0 0 0 .05  1.25 0 0 0 -.55"/></filter>
+    <filter id="down" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".28 .012" numOctaves="2" seed="9" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .19  0 0 0 0 .05  1.25 0 0 0 -.55"/></filter>
+    <filter id="light" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".014 .3" numOctaves="2" seed="21" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 .93  0 0 0 0 .75  0 1.35 0 0 -.56"/></filter>
+    <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 0h3v3H0zM3 3h3v3H3z" fill="#fff3d2" fill-opacity=".17"/>
+      <path d="M3 0h3v3H3zM0 3h3v3H0z" fill="#5a3a0c" fill-opacity=".11"/>
+      <path d="M0 0h6M0 3h6M0 0v6M3 0v6" stroke="#4a2f08" stroke-opacity=".24" stroke-width=".7"/>
+    </pattern>
+  </defs>
+  <rect width="240" height="240" fill="#d3ae6c"/>
+  <rect width="240" height="240" filter="url(#across)"/>
+  <rect width="240" height="240" filter="url(#down)"/>
+  <rect width="240" height="240" filter="url(#light)"/>
+  <rect width="240" height="240" fill="url(#weave)"/>
+</svg>
